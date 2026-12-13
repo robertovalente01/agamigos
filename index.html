@@ -101,6 +101,7 @@ td.am{color:#8fa7c4} td.d{color:#f87171} td.art{font-size:.76rem;opacity:.78}
 .hino-info span{font-size:.74rem;opacity:.66;display:block;margin-top:2px;line-height:1.35}
 .hino audio{width:100%;margin-top:4px;filter:invert(.92) hue-rotate(180deg)}
 .hino-letra{columns:2;column-gap:34px}
+@media(max-width:1100px){.hino-letra{columns:1}}
 .hino-letra .estrofe{break-inside:avoid;margin:0 0 22px}
 .hino-letra p{font-size:.9rem;line-height:1.7;opacity:.86;margin:0}
 .hino-letra .refrao{background:rgba(242,193,78,.07);border-left:3px solid #f2c14e;padding:12px 0 12px 14px;border-radius:0 8px 8px 0}
@@ -177,7 +178,7 @@ td.am{color:#8fa7c4} td.d{color:#f87171} td.art{font-size:.76rem;opacity:.78}
       <b>Hino do AGA</b>
       <span>Grandes Amigos — letra e música de Carlúcio Assis</span>
     </div>
-    <audio id="hinoAudio" controls preload="none">
+    <audio id="hinoAudio" controls preload="metadata">
       <source src="audio/hino-aga.mp3" type="audio/mpeg">
       Seu navegador não toca áudio. <a href="audio/hino-aga.mp3">Baixe o hino aqui</a>.
     </audio>
